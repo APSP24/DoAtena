@@ -1,11 +1,11 @@
 ## DoAtena (Bulk Japanese Postcard Address Generator)
 
 A lightweight Windows desktop utility for generating printable Japanese postcard (Hagaki) address PDFs in bulk directly from an Excel spreadsheet.
-- App Name: DoAtena (Bulk Japanese Postcard Address Generator)
-- Developer / Copyright: APSP24
-- Initial Release: January 2, 2015
-- Platform: Windows Desktop Application (.exe)
-- Contact: apsp24.net
+- **App Name:** DoAtena (Bulk Japanese Postcard Address Generator)
+- **Developer / Copyright:** APSP24
+- **Initial Release:** January 2, 2015
+- **Platform:** Windows Desktop Application (.exe)
+- **Contact:** https://apsp24.net/sw/mail
 
 > [!NOTE]
 > **About Japanese Postcard (Hagaki) Formatting:**
@@ -15,10 +15,10 @@ A lightweight Windows desktop utility for generating printable Japanese postcard
 
 ## System Requirements
 
-- OS: Windows 11 or Windows 10
-- Runtime: Microsoft .NET Framework 4.8
-- Software: Microsoft Excel (must be installed locally)
-- Hardware: A configured printer driver that supports Japanese postcard (Hagaki) paper sizes
+- **OS:** Windows 11 or Windows 10
+- **Runtime:** Microsoft .NET Framework 4.8
+- **Software:** Microsoft Excel (must be installed locally)
+- **Hardware:** A configured printer driver that supports Japanese postcard (Hagaki) paper sizes
 
 ## Who Is This For?
 
@@ -34,13 +34,13 @@ A lightweight Windows desktop utility for generating printable Japanese postcard
 
 ## How to Use
 
-1. Launch DoAtena.exe.
-2. Load your data by entering the file path to the included Data.xlsx template:
+1. Launch `DoAtena.exe`.
+2. Load your data by entering the file path to the included `Data.xlsx` template:
 > [!TIP]
-> - Double-click the input field to browse for the file, or simply drag and drop Data.xlsx directly into the box.
-3. Click the "Execute" button.
-4. Your generated address PDFs will be saved to an Output folder automatically created in the same directory as the app.
-5. When finished, click the × button in the top-right corner to exit.
+> - Double-click the input field to browse for the file, or simply drag and drop `Data.xlsx` directly into the box.
+3. Click the **"Execute"** button.
+4. Your generated address PDFs will be saved to an `Output` folder automatically created in the same directory as the app.
+5. When finished, click the **"×"** button in the top-right corner to exit.
 
 > [!WARNING]
 > - This app relies on your printer's paper size definitions and will not work if your default printer does not support Japanese postcard (Hagaki) dimensions.
@@ -48,12 +48,12 @@ A lightweight Windows desktop utility for generating printable Japanese postcard
 
 ## Installation
 
-Simply extract and move the DoAtena folder anywhere on your PC or USB drive.
+Simply extract and move the `DoAtena` folder anywhere on your PC or USB drive.
 
 ## Uninstallation
 
-1. Ensure DoAtena.exe is closed.
-2. Delete the DoAtena folder.
+1. Ensure `DoAtena.exe` is closed.
+2. Delete the `DoAtena` folder.
 
 ## Changelog
 
@@ -76,4 +76,4 @@ Simply extract and move the DoAtena folder anywhere on your PC or USB drive.
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+This project is licensed under the MIT License - see the [LICENSE](./LICENSE) file for details.
